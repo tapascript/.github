@@ -61,7 +61,7 @@ Check out my latest videos:
   </td>
   <td>
     <a href="https://www.youtube.com/watch?v=2LV3oZ85eeA">
-      <strong>Why You Shouldn't Be Scared of AI Anymore 😱</strong>
+      <strong>AI Is Changing Software Development — Should Developers Be Worried?</strong>
     </a>
     <br/>
     Is AI going to replace software developers? Will programming become irrelevant? And should you be worried about the future of your career?  If you’re a developer feeling overwhelmed by AI tools, AI ag...
