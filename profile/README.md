@@ -43,6 +43,20 @@ Check out my latest videos:
 
 <tr>
   <td width="160">
+    <a href="https://www.youtube.com/watch?v=Wf9DtMw8czA">
+      <img src="https://img.youtube.com/vi/Wf9DtMw8czA/mqdefault.jpg" width="150"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://www.youtube.com/watch?v=Wf9DtMw8czA">
+      <strong>React + TypeScript in the AI Era: What Every Developer Must Know</strong>
+    </a>
+    <br/>
+    Artificial Intelligence can generate an entire React application with TypeScript in seconds. But do you understand the code it generates? Can you read the types, understand the props, work with hooks,...
+  </td>
+</tr>
+<tr>
+  <td width="160">
     <a href="https://www.youtube.com/watch?v=nDXtwwry95I">
       <img src="https://img.youtube.com/vi/nDXtwwry95I/mqdefault.jpg" width="150"/>
     </a>
@@ -81,20 +95,6 @@ Check out my latest videos:
     </a>
     <br/>
     AI is changing the way we build software. But amidst all the excitement, new tools, coding agents, and bold predictions, there’s a lot of confusion about what this actually means for developers.  Shou...
-  </td>
-</tr>
-<tr>
-  <td width="160">
-    <a href="https://www.youtube.com/watch?v=m9zM5vVPiDk">
-      <img src="https://img.youtube.com/vi/m9zM5vVPiDk/mqdefault.jpg" width="150"/>
-    </a>
-  </td>
-  <td>
-    <a href="https://www.youtube.com/watch?v=m9zM5vVPiDk">
-      <strong>Vibe Coding Is Easy. Shipping to Production Is NOT! 😳</strong>
-    </a>
-    <br/>
-    You built an app with AI. It works perfectly on your machine. But can you actually ship it to production? 🤔  Vibe coding has made building applications easier than ever. Be it JavaScript, React, Node...
   </td>
 </tr>
 <tr>
