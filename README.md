@@ -41,6 +41,20 @@ Check out my latest videos:
 
 <tr>
   <td width="160">
+    <a href="https://www.youtube.com/watch?v=Knf5d_yT4aE">
+      <img src="https://img.youtube.com/vi/Knf5d_yT4aE/mqdefault.jpg" width="150"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://www.youtube.com/watch?v=Knf5d_yT4aE">
+      <strong>How Can a Website Trick Your Browser? 🤯 (CSRF Explained)</strong>
+    </a>
+    <br/>
+    Learn how a CSRF attack can drain your bank account without your password. This breakdown shows exactly how malicious sites exploit forged requests to steal money.  Cross-Site Request Forgery remains ...
+  </td>
+</tr>
+<tr>
+  <td width="160">
     <a href="https://www.youtube.com/watch?v=Wf9DtMw8czA">
       <img src="https://img.youtube.com/vi/Wf9DtMw8czA/mqdefault.jpg" width="150"/>
     </a>
@@ -79,20 +93,6 @@ Check out my latest videos:
     </a>
     <br/>
     Is AI going to replace software developers? Will programming become irrelevant? And should you be worried about the future of your career?  If you’re a developer feeling overwhelmed by AI tools, AI ag...
-  </td>
-</tr>
-<tr>
-  <td width="160">
-    <a href="https://www.youtube.com/watch?v=k2rkUGDr06s">
-      <img src="https://img.youtube.com/vi/k2rkUGDr06s/mqdefault.jpg" width="150"/>
-    </a>
-  </td>
-  <td>
-    <a href="https://www.youtube.com/watch?v=k2rkUGDr06s">
-      <strong>What Every Developer Needs to Understand About AI (Beyond the Hype!)</strong>
-    </a>
-    <br/>
-    AI is changing the way we build software. But amidst all the excitement, new tools, coding agents, and bold predictions, there’s a lot of confusion about what this actually means for developers.  Shou...
   </td>
 </tr>
 <tr>
