@@ -43,6 +43,20 @@ Check out my latest videos:
 
 <tr>
   <td width="160">
+    <a href="https://www.youtube.com/watch?v=txXXBTHBA2A">
+      <img src="https://img.youtube.com/vi/txXXBTHBA2A/mqdefault.jpg" width="150"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://www.youtube.com/watch?v=txXXBTHBA2A">
+      <strong>YOUR KNOWLEDGE + AI = BETTER DEVELOPER, ft. Santosh Yadav</strong>
+    </a>
+    <br/>
+    Is AI making software engineers better, or just creating more chaos in your codebase? Watch this candid conversation with 18-year tech veteran Santosh Yadav to learn how combining deep engineering fun...
+  </td>
+</tr>
+<tr>
+  <td width="160">
     <a href="https://www.youtube.com/watch?v=Knf5d_yT4aE">
       <img src="https://img.youtube.com/vi/Knf5d_yT4aE/mqdefault.jpg" width="150"/>
     </a>
@@ -67,20 +81,6 @@ Check out my latest videos:
     </a>
     <br/>
     Artificial Intelligence can generate an entire React application with TypeScript in seconds. But do you understand the code it generates? Can you read the types, understand the props, work with hooks,...
-  </td>
-</tr>
-<tr>
-  <td width="160">
-    <a href="https://www.youtube.com/watch?v=nDXtwwry95I">
-      <img src="https://img.youtube.com/vi/nDXtwwry95I/mqdefault.jpg" width="150"/>
-    </a>
-  </td>
-  <td>
-    <a href="https://www.youtube.com/watch?v=nDXtwwry95I">
-      <strong>How Can a Hacker Access Your Account Without Your Password? 🤯</strong>
-    </a>
-    <br/>
-    Can someone compromise your online account without ever knowing your password? Absolutely! 🤯 And understanding why is an important part of modern Web Security and Cybersecurity.  In today’s interconn...
   </td>
 </tr>
 <tr>
