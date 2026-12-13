@@ -41,6 +41,20 @@ Check out my latest videos:
 
 <tr>
   <td width="160">
+    <a href="https://www.youtube.com/watch?v=hp8V5kyCSgU">
+      <img src="https://img.youtube.com/vi/hp8V5kyCSgU/mqdefault.jpg" width="150"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://www.youtube.com/watch?v=hp8V5kyCSgU">
+      <strong>TypeScript in React & Node: Why It's NOT Enough?</strong>
+    </a>
+    <br/>
+    Using TypeScript in both your React frontend and Node.js backend doesn't automatically guarantee they agree on the data they exchange. In fact, a tiny mismatch between your frontend types and backend ...
+  </td>
+</tr>
+<tr>
+  <td width="160">
     <a href="https://www.youtube.com/watch?v=txXXBTHBA2A">
       <img src="https://img.youtube.com/vi/txXXBTHBA2A/mqdefault.jpg" width="150"/>
     </a>
@@ -65,20 +79,6 @@ Check out my latest videos:
     </a>
     <br/>
     Learn how a CSRF attack can drain your bank account without your password. This breakdown shows exactly how malicious sites exploit forged requests to steal money.  Cross-Site Request Forgery remains ...
-  </td>
-</tr>
-<tr>
-  <td width="160">
-    <a href="https://www.youtube.com/watch?v=Wf9DtMw8czA">
-      <img src="https://img.youtube.com/vi/Wf9DtMw8czA/mqdefault.jpg" width="150"/>
-    </a>
-  </td>
-  <td>
-    <a href="https://www.youtube.com/watch?v=Wf9DtMw8czA">
-      <strong>React + TypeScript in the AI Era: What Every Developer Must Know</strong>
-    </a>
-    <br/>
-    Artificial Intelligence can generate an entire React application with TypeScript in seconds. But do you understand the code it generates? Can you read the types, understand the props, work with hooks,...
   </td>
 </tr>
 <tr>
