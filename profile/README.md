@@ -43,6 +43,20 @@ Check out my latest videos:
 
 <tr>
   <td width="160">
+    <a href="https://www.youtube.com/watch?v=9SBu_Tlrds8">
+      <img src="https://img.youtube.com/vi/9SBu_Tlrds8/mqdefault.jpg" width="150"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://www.youtube.com/watch?v=9SBu_Tlrds8">
+      <strong>Stop Lifting State Up in React! 🤯 (Do This Instead) #reactjs</strong>
+    </a>
+    <br/>
+    Learn how to master lifting state up in React to manage data flow between your components effectively. This pattern helps you synchronize search inputs across your application.  Managing shared data i...
+  </td>
+</tr>
+<tr>
+  <td width="160">
     <a href="https://www.youtube.com/watch?v=hp8V5kyCSgU">
       <img src="https://img.youtube.com/vi/hp8V5kyCSgU/mqdefault.jpg" width="150"/>
     </a>
@@ -67,20 +81,6 @@ Check out my latest videos:
     </a>
     <br/>
     Is AI making software engineers better, or just creating more chaos in your codebase? Watch this candid conversation with 18-year tech veteran Santosh Yadav to learn how combining deep engineering fun...
-  </td>
-</tr>
-<tr>
-  <td width="160">
-    <a href="https://www.youtube.com/watch?v=Knf5d_yT4aE">
-      <img src="https://img.youtube.com/vi/Knf5d_yT4aE/mqdefault.jpg" width="150"/>
-    </a>
-  </td>
-  <td>
-    <a href="https://www.youtube.com/watch?v=Knf5d_yT4aE">
-      <strong>How Can a Website Trick Your Browser? 🤯 (CSRF Explained)</strong>
-    </a>
-    <br/>
-    Learn how a CSRF attack can drain your bank account without your password. This breakdown shows exactly how malicious sites exploit forged requests to steal money.  Cross-Site Request Forgery remains ...
   </td>
 </tr>
 <tr>
