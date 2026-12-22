@@ -43,6 +43,20 @@ Check out my latest videos:
 
 <tr>
   <td width="160">
+    <a href="https://www.youtube.com/watch?v=FXYWe5DRSK0">
+      <img src="https://img.youtube.com/vi/FXYWe5DRSK0/mqdefault.jpg" width="150"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://www.youtube.com/watch?v=FXYWe5DRSK0">
+      <strong>TypeScript 7.1 Changes How AI Coding Agents Work! 🤖</strong>
+    </a>
+    <br/>
+    Every time an AI coding agent like Claude, Codex, or Antigravity edits your files directly on disk, it triggers unnecessary linters, builds, and endless generate-run-fix loops. With the new TypeScript...
+  </td>
+</tr>
+<tr>
+  <td width="160">
     <a href="https://www.youtube.com/watch?v=9SBu_Tlrds8">
       <img src="https://img.youtube.com/vi/9SBu_Tlrds8/mqdefault.jpg" width="150"/>
     </a>
@@ -67,20 +81,6 @@ Check out my latest videos:
     </a>
     <br/>
     Using TypeScript in both your React frontend and Node.js backend doesn't automatically guarantee they agree on the data they exchange. In fact, a tiny mismatch between your frontend types and backend ...
-  </td>
-</tr>
-<tr>
-  <td width="160">
-    <a href="https://www.youtube.com/watch?v=txXXBTHBA2A">
-      <img src="https://img.youtube.com/vi/txXXBTHBA2A/mqdefault.jpg" width="150"/>
-    </a>
-  </td>
-  <td>
-    <a href="https://www.youtube.com/watch?v=txXXBTHBA2A">
-      <strong>YOUR KNOWLEDGE + AI = BETTER DEVELOPER, ft. Santosh Yadav</strong>
-    </a>
-    <br/>
-    Is AI making software engineers better, or just creating more chaos in your codebase? Watch this candid conversation with 18-year tech veteran Santosh Yadav to learn how combining deep engineering fun...
   </td>
 </tr>
 <tr>
