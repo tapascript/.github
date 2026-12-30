@@ -43,6 +43,20 @@ Check out my latest videos:
 
 <tr>
   <td width="160">
+    <a href="https://www.youtube.com/watch?v=Lyel73s0cvg">
+      <img src="https://img.youtube.com/vi/Lyel73s0cvg/mqdefault.jpg" width="150"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://www.youtube.com/watch?v=Lyel73s0cvg">
+      <strong>I Got Hacked on GitHub—Here Is How You Can Prevent It</strong>
+    </a>
+    <br/>
+    My private GitHub repository got hacked, even with Two-Factor Authentication (2FA) enabled and my password completely intact. If you collaborate on private GitHub repos or run npm install on shared pr...
+  </td>
+</tr>
+<tr>
+  <td width="160">
     <a href="https://www.youtube.com/watch?v=FXYWe5DRSK0">
       <img src="https://img.youtube.com/vi/FXYWe5DRSK0/mqdefault.jpg" width="150"/>
     </a>
@@ -67,20 +81,6 @@ Check out my latest videos:
     </a>
     <br/>
     Learn how to master lifting state up in React to manage data flow between your components effectively. This pattern helps you synchronize search inputs across your application.  Managing shared data i...
-  </td>
-</tr>
-<tr>
-  <td width="160">
-    <a href="https://www.youtube.com/watch?v=hp8V5kyCSgU">
-      <img src="https://img.youtube.com/vi/hp8V5kyCSgU/mqdefault.jpg" width="150"/>
-    </a>
-  </td>
-  <td>
-    <a href="https://www.youtube.com/watch?v=hp8V5kyCSgU">
-      <strong>TypeScript in React & Node: Why It's NOT Enough?</strong>
-    </a>
-    <br/>
-    Using TypeScript in both your React frontend and Node.js backend doesn't automatically guarantee they agree on the data they exchange. In fact, a tiny mismatch between your frontend types and backend ...
   </td>
 </tr>
 <tr>
