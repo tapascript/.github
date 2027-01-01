@@ -41,6 +41,20 @@ Check out my latest videos:
 
 <tr>
   <td width="160">
+    <a href="https://www.youtube.com/watch?v=0zxPGQIdloo">
+      <img src="https://img.youtube.com/vi/0zxPGQIdloo/mqdefault.jpg" width="150"/>
+    </a>
+  </td>
+  <td>
+    <a href="https://www.youtube.com/watch?v=0zxPGQIdloo">
+      <strong>This Means the WORLD To Me 🌎😭 #thankyou #community #shorts</strong>
+    </a>
+    <br/>
+    2026 was a year of learning, change, challenges, and new possibilities. ❤️  Before stepping into 2027, I want to say a big THANK YOU to everyone who has been part of the tapaScript journey.  The world...
+  </td>
+</tr>
+<tr>
+  <td width="160">
     <a href="https://www.youtube.com/watch?v=Lyel73s0cvg">
       <img src="https://img.youtube.com/vi/Lyel73s0cvg/mqdefault.jpg" width="150"/>
     </a>
@@ -65,20 +79,6 @@ Check out my latest videos:
     </a>
     <br/>
     Every time an AI coding agent like Claude, Codex, or Antigravity edits your files directly on disk, it triggers unnecessary linters, builds, and endless generate-run-fix loops. With the new TypeScript...
-  </td>
-</tr>
-<tr>
-  <td width="160">
-    <a href="https://www.youtube.com/watch?v=9SBu_Tlrds8">
-      <img src="https://img.youtube.com/vi/9SBu_Tlrds8/mqdefault.jpg" width="150"/>
-    </a>
-  </td>
-  <td>
-    <a href="https://www.youtube.com/watch?v=9SBu_Tlrds8">
-      <strong>Stop Lifting State Up in React! 🤯 (Do This Instead) #reactjs</strong>
-    </a>
-    <br/>
-    Learn how to master lifting state up in React to manage data flow between your components effectively. This pattern helps you synchronize search inputs across your application.  Managing shared data i...
   </td>
 </tr>
 <tr>
